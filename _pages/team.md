@@ -13,7 +13,7 @@ layouts_gallery:
   - url: /assets/images/mm-layout-archive.png
     image_path: /assets/images/mm-layout-archive.png
     alt: "archive layout example"
-last_modified_at: 2026-10-06
+last_modified_at: 2026-12-15
 toc: false
 ---
 
@@ -26,7 +26,7 @@ td, th {
 ### Team   
 
 |:-------------:|:-------------:|:-------------:|:-------------:|
-|<img src="/assets/images/adrian.png"  style="width: 120px;">|<img src="/assets/images/zack.jpeg"  style="width: 120px;">|<img src="/assets/images/joe.jpg"  style="width: 120px;">|<img src="/assets/images/jia.jpeg"  style="width: 120px;">|
+|<img src="/assets/images/adrian.jpg"  style="width: 120px;">|<img src="/assets/images/zack.jpeg"  style="width: 120px;">|<img src="/assets/images/joe.jpg"  style="width: 120px;">|<img src="/assets/images/jia.jpeg"  style="width: 120px;">|
 |[Adrian Bayer](https://adrianbayer.github.io/) | [Zack Li](https://zack.li/) | [Joe DeRose](https://j-dr.github.io/) | [Jia Liu](https://liuxx479.github.io) |
 | MIT/Harvard/Perimeter | UC Berkeley/LBL | UC Berkeley/LBL| Kavli IPMU |
 
