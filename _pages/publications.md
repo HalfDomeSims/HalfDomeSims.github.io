@@ -23,7 +23,7 @@ toc: false
 Adrian E. Bayer, Yici Zhong, Zack Li, Joseph DeRose, Yu Feng, Jia Liu\
 [JCAP 05 (2025) 016](https://doi.org/10.1088/1475-7516/2025/05/016)
 
-## Analysis papers
+## Analysis papers using HalfDome
 
 **DESIgning the Multimodal Cosmos: Constrained Realization of CMB Lensing, Galaxy Weak Lensing, and kSZ from Neural Reconstruction of DESI DR1 LRGs** ([arXiv](https://arxiv.org/abs/2612.13687))\
 Adrian E. Bayer, Daniel J. Eisenstein, Liam Parker\
