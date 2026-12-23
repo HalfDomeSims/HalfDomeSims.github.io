@@ -13,7 +13,7 @@ layouts_gallery:
   - url: /assets/images/mm-layout-archive.png
     image_path: /assets/images/mm-layout-archive.png
     alt: "archive layout example"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 toc: false
 ---
 
@@ -24,6 +24,10 @@ Adrian E. Bayer, Yici Zhong, Zack Li, Joseph DeRose, Yu Feng, Jia Liu\
 [JCAP 05 (2025) 016](https://doi.org/10.1088/1475-7516/2025/05/016)
 
 ## Analysis papers using HalfDome
+
+**Fast Construction of Continuous Dark Matter Light Cones** ([arXiv](https://arxiv.org/abs/2612.30731))\
+Yuqi Kang, Bin Hu, Yin Li\
+[arXiv:2612.30731 (2026)](https://arxiv.org/abs/2612.30731)
 
 **DESIgning the Multimodal Cosmos: Constrained Realization of CMB Lensing, Galaxy Weak Lensing, and kSZ from Neural Reconstruction of DESI DR1 LRGs** ([arXiv](https://arxiv.org/abs/2612.13687))\
 Adrian E. Bayer, Daniel J. Eisenstein, Liam Parker\
