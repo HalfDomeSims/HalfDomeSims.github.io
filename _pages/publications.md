@@ -33,13 +33,25 @@ Yuqi Kang, Bin Hu, Yin Li\
 Adrian E. Bayer, Daniel J. Eisenstein, Liam Parker\
 [arXiv:2612.13687 (2026)](https://arxiv.org/abs/2612.13687)
 
+**HierArchical Wavelet Coefficients on the Sphere (HAWCS): The Scattering Transform on Spherical Maps** ([arXiv](https://arxiv.org/abs/2609.25548))\
+Arefe Abghari, Lukas T. Hergt, Douglas Scott, Raelyn M. Sullivan\
+[arXiv:2609.25548 (2026)](https://arxiv.org/abs/2609.25548)
+
 **Field-Level Baryon Acoustic Oscillation Reconstruction of the DESI DR1 Luminous Red Galaxies with Linear Field Transformer (LiFT)** ([arXiv](https://arxiv.org/abs/2609.14862))\
 Liam Parker, Uroš Seljak, Adrian E. Bayer, Richard Feder, David Valcin\
 [arXiv:2609.14862 (2026)](https://arxiv.org/abs/2609.14862)
 
+**It's All About the Environment: Local f<sub>NL</sub> from a Dark Matter Conditioned Multitracer Analysis** ([arXiv](https://arxiv.org/abs/2609.04313))\
+Julius Adolff, Uroš Seljak\
+[arXiv:2609.04313 (2026)](https://arxiv.org/abs/2609.04313)
+
 **Impact of Simulation Box Size for Weak Lensing: Replication and Super-Sample Effects** ([arXiv](https://arxiv.org/abs/2511.20423))\
 Akira Tokiwa, Adrian E. Bayer, Joaquin Armijo, Jia Liu, Ryo Terasawa, Leander Thiele, Marcelo Alvarez, Linda Blot, Masahiro Takada\
 [JCAP 07 (2026) 023](https://doi.org/10.1088/1475-7516/2026/07/023)
+
+**Built-in Precision: Improving Cluster Cosmology through the Self-Calibration of a Galaxy Cluster Sample** ([arXiv](https://arxiv.org/abs/2510.14464))\
+Junhao Zhan, Christian L. Reichardt\
+[PASA 43 (2026) e003](https://doi.org/10.1017/pasa.2025.10132)
 
 **Super-Sample Covariance of the Power Spectrum, Bispectrum, Halos, Voids, and Their Cross Covariances** ([arXiv](https://arxiv.org/abs/2210.15647))\
 Adrian E. Bayer, Jia Liu, Ryo Terasawa, Alexandre Barreira, Yici Zhong, Yu Feng\
