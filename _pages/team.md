@@ -13,7 +13,7 @@ layouts_gallery:
   - url: /assets/images/mm-layout-archive.png
     image_path: /assets/images/mm-layout-archive.png
     alt: "archive layout example"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 toc: false
 ---
 
@@ -45,10 +45,10 @@ td, th {
 |[Joaquin Armijo](https://jarmijotorres.github.io/Joaquin.Armijo.Torres/) | [Leander Thiele](https://leanderthiele.github.io/) | [Yuka Yamada](https://www.s.u-tokyo.ac.jp/en/story/newsletter/page/10727/) | [Miguel Ruiz Granda](https://orcid.org/0000-0003-2086-0043)|
 | Kavli IPMU | Kavli IPMU | U Tokyo | IFCA |
 
-|:-------------:|:-------------:|
-| <img src="/assets/images/pug.png"  style="width: 120px;">|<img src="/assets/images/alex.png"  style="width: 120px;">|<img src="/assets/images/mat.jpeg"  style="width: 120px;">| 
-| [Giuseppe Puglisi](https://giuspugl.github.io/)|[Alex Laguë](https://alexlague.github.io/) | [Mathew Madhavacheril](https://msyriac.github.io/)| 
-| U Catania| U Penn | U Penn | 
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| <img src="/assets/images/pug.png"  style="width: 120px;">|<img src="/assets/images/alex.png"  style="width: 120px;">|<img src="/assets/images/mat.jpeg"  style="width: 120px;">|<img src="/assets/images/kristers.jpg"  style="width: 120px;">|
+| [Giuseppe Puglisi](https://giuspugl.github.io/)|[Alex Laguë](https://alexlague.github.io/) | [Mathew Madhavacheril](https://msyriac.github.io/)| [Kristers Nagainis](https://research.lu.lv/en/persons/kristers-nagainis/) |
+| U Catania| U Penn | U Penn | U Latvia |
 
 ### Past Contributors  
 
