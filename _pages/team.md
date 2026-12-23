@@ -21,6 +21,30 @@ toc: false
 td, th {
    border: none!important;
 }
+/* Team grid: four equal columns in every row so photos line up; long names wrap. */
+.page__content table {
+   display: table;
+   table-layout: fixed;
+   width: 100%;
+   max-width: 760px;
+}
+.page__content td {
+   width: 25%;
+   text-align: center;
+   vertical-align: top;
+   padding-left: 0.2em;
+   padding-right: 0.2em;
+   overflow-wrap: break-word;
+}
+.page__content td img {
+   max-width: 100%;
+   height: auto;
+}
+@media (max-width: 380px) {
+   .page__content td {
+      font-size: 0.9em;
+   }
+}
 </style>
 
 ### Team   
@@ -53,9 +77,9 @@ td, th {
 ### Past Contributors  
 
 |:-------------:|:-------------:|:-------------:|:-------------:|
-| <img src="/assets/images/will.png"  style="width: 120px;"> | <img src="/assets/images/hideki.png"  style="width: 120px;"> | <img src="/assets/images/junjie.jpeg"  style="width: 120px;"> |
-| [Will Coulton](https://www.damtp.cam.ac.uk/person/wrc27) | [Hideki Tanimura](https://inspirehep.net/authors/1890766) | [Junjie Xia](https://db.ipmu.jp/member/personal/7035en.html) |
-| Cambridge | Kavli IPMU | Kavli IPMU |
+| <img src="/assets/images/will.png"  style="width: 120px;"> | <img src="/assets/images/hideki.png"  style="width: 120px;"> | <img src="/assets/images/junjie.jpeg"  style="width: 120px;"> |  |
+| [Will Coulton](https://www.damtp.cam.ac.uk/person/wrc27) | [Hideki Tanimura](https://inspirehep.net/authors/1890766) | [Junjie Xia](https://db.ipmu.jp/member/personal/7035en.html) |  |
+| Cambridge | Kavli IPMU | Kavli IPMU |  |
 
 
 
